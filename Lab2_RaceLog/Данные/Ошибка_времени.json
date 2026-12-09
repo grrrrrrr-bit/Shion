@@ -1,0 +1,4 @@
+[
+  { "Id": 1, "Driver": "Анна", "Car": "Toyota GR Supra", "Track": "Озёрное кольцо", "LapSeconds": 94 },
+  { "Id": 2, "Driver": "Борис", "Car": "Nissan Z", "Track": "Речной спринт", "LapSeconds": 601 }
+]

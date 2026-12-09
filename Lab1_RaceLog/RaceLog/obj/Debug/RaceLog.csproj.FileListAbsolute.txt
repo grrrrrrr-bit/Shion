@@ -1,0 +1,6 @@
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab1_RaceLog\RaceLog\bin\Debug\RaceLog.exe
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab1_RaceLog\RaceLog\bin\Debug\RaceLog.pdb
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab1_RaceLog\RaceLog\obj\Debug\RaceLog.csproj.AssemblyReference.cache
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab1_RaceLog\RaceLog\obj\Debug\RaceLog.csproj.CoreCompileInputs.cache
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab1_RaceLog\RaceLog\obj\Debug\RaceLog.exe
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab1_RaceLog\RaceLog\obj\Debug\RaceLog.pdb

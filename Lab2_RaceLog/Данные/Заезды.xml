@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfRaceResult xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <RaceResult><Id>1</Id><Driver>Анна</Driver><Car>Toyota GR Supra</Car><Track>Озёрное кольцо</Track><LapSeconds>94</LapSeconds></RaceResult>
+  <RaceResult><Id>2</Id><Driver>Борис</Driver><Car>Nissan Z</Car><Track>Речной спринт</Track><LapSeconds>126</LapSeconds></RaceResult>
+  <RaceResult><Id>3</Id><Driver>Анна</Driver><Car>Mazda RX-8</Car><Track>Лесная петля</Track><LapSeconds>88</LapSeconds></RaceResult>
+  <RaceResult><Id>4</Id><Driver>Вера</Driver><Car>Honda Civic Type R</Car><Track>Озёрное кольцо</Track><LapSeconds>112</LapSeconds></RaceResult>
+  <RaceResult><Id>5</Id><Driver>Глеб</Driver><Car>Subaru WRX STI</Car><Track>Лесная петля</Track><LapSeconds>105</LapSeconds></RaceResult>
+  <RaceResult><Id>6</Id><Driver>Дина</Driver><Car>Mitsubishi Lancer Evo IX</Car><Track>Речной спринт</Track><LapSeconds>134</LapSeconds></RaceResult>
+</ArrayOfRaceResult>

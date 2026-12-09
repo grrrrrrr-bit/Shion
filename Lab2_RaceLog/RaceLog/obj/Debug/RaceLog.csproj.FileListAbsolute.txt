@@ -1,0 +1,17 @@
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\RaceLog.exe
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\RaceLog.pdb
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\System.Buffers.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\System.Memory.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\obj\Debug\RaceLog.csproj.AssemblyReference.cache
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\obj\Debug\RaceLog.csproj.CoreCompileInputs.cache
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\obj\Debug\RaceLog.csproj.Up2Date
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\obj\Debug\RaceLog.exe
+C:\Users\mdffd\Documents\Codex\2026-12-09\c\outputs\Lab2_RaceLog\RaceLog\obj\Debug\RaceLog.pdb

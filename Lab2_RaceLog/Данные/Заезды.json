@@ -1,0 +1,8 @@
+[
+  { "Id": 1, "Driver": "Анна", "Car": "Toyota GR Supra", "Track": "Озёрное кольцо", "LapSeconds": 94 },
+  { "Id": 2, "Driver": "Борис", "Car": "Nissan Z", "Track": "Речной спринт", "LapSeconds": 126 },
+  { "Id": 3, "Driver": "Анна", "Car": "Mazda RX-8", "Track": "Лесная петля", "LapSeconds": 88 },
+  { "Id": 4, "Driver": "Вера", "Car": "Honda Civic Type R", "Track": "Озёрное кольцо", "LapSeconds": 112 },
+  { "Id": 5, "Driver": "Глеб", "Car": "Subaru WRX STI", "Track": "Лесная петля", "LapSeconds": 105 },
+  { "Id": 6, "Driver": "Дина", "Car": "Mitsubishi Lancer Evo IX", "Track": "Речной спринт", "LapSeconds": 134 }
+]
